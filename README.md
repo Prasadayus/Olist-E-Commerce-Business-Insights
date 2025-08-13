@@ -86,8 +86,4 @@ The following ER diagram shows the relationships between the main tables in the 
 
 - [Olist Brazilian E-Commerce Public Dataset on Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce/data)
 
----
 
-## License
-
-This project is for educational and analytical purposes. Please refer to the [Kaggle dataset license](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce/data) for data usage terms.
